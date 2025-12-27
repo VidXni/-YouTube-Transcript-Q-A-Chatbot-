@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>YouTube Transcript Tool</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Chat with YouTube Video</h1>
+
+    <div class="columns">
+      <div class="column chat-column">
+        <input id="urlInput" type="text" placeholder="Paste YouTube URL" />
+        <button onclick="getTranscript()">Get Transcript</button>
+
+        <div id="chatBox" class="chat-box"></div>
+        
+        <input
+          id="chatInput"
+          type="text"
+          placeholder="Ask something about the video..."
+        />
+        <button onclick="sendMessage()">Send</button>
+      </div>
+
+      <div class="column output-column">
+        <pre id="output">Transcript will appear here...</pre>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
