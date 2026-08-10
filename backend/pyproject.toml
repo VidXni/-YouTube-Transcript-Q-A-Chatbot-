@@ -16,4 +16,15 @@ dependencies = [
     "pytube>=15.0.0",
     "uvicorn>=0.38.0",
     "youtube-transcript-api>=1.2.3",
+    "yt_dlp>=2023.12.30",
+    "pydub>=0.25.1",
+    "openai>=1.30.0",
+    "tiktoken>=0.7.0",
+    "librosa>=0.10.2"
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.2.2",
+    "pytest-mock>=3.14.0",
 ]
